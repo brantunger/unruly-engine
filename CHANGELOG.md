@@ -11,6 +11,13 @@ Only `feat:` and `fix:` changes are listed. Since [#95](https://github.com/brant
 dependency updates and other maintenance ship with the next release without their own entries, so some
 earlier releases still show a Dependencies section.
 
+## [3.0.1](https://github.com/brantunger/unruly-engine/compare/v3.0.0...v3.0.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* an MVEL rule fails with a message when a run's fact has the name of a property the rule reads from another value ([#1425](https://github.com/brantunger/unruly-engine/issues/1425)) ([97bba73](https://github.com/brantunger/unruly-engine/commit/97bba7320adb6da62df2b3298f6a3802cd98a262))
+
 ## [3.0.0](https://github.com/brantunger/unruly-engine/compare/v2.35.4...v3.0.0) (2026-11-12)
 
 
